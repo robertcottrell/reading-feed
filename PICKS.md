@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-09 | [Forrest MacGregor’s Problem (The Believer)](https://www.thebeliever.net/forrest-macgregors-problem/) | Chelsea Edgar
+- 2026-12-01 | [A Life Supremely Lived (Dublin Review of Books)](https://drb.ie/article/a-life-supremely-lived/) | John Banville
+- 2026-12-07 | [What Can We Learn From the Absurdity of Boltzmann Brains? (Quanta Magazine)](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/) | Stephen Ornes
 - 2026-12-16 | [The Performance of Having Ideas (Furqaan, Substack)](https://exurbius.substack.com/p/the-performance-of-having-ideas) | Furqaan
 - 2026-12-15 | [The Hunt for Red Algae (bioGraphic)](https://biographic.com/the-hunt-for-red-algae/) | Ben Seal
 - 2026-12-12 | [Everything Is Fiction (Investing 101)](https://investing101.substack.com/p/everything-is-fiction) | Kyle Harrison
