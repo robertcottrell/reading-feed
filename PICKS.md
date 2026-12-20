@@ -1,0 +1,13 @@
+# Past picks
+
+Every article that has been in the feed. Check here before adding one.
+
+- 2026-12-16 | [The Performance of Having Ideas (Furqaan, Substack)](https://exurbius.substack.com/p/the-performance-of-having-ideas) | Furqaan
+- 2026-12-15 | [The Hunt for Red Algae (bioGraphic)](https://biographic.com/the-hunt-for-red-algae/) | Ben Seal
+- 2026-12-12 | [Everything Is Fiction (Investing 101)](https://investing101.substack.com/p/everything-is-fiction) | Kyle Harrison
+- 2026-12-10 | [To Revive an Estuary (Earth Island Journal)](https://www.earthisland.org/journal/index.php/magazine/entry/reviving-an-indigenous-foodway-in-the-cowichan-estuary) | Serena Renner
+- 2026-12-10 | [Two Encounters With ‘Ruth’ (Defector)](https://defector.com/two-encounters-with-ruth) | Rachel Vorona Cote
+- 2026-12-10 | [A Revolutionary Species (Polytropolis)](https://www.polytropolis.com/p/a-revolutionary-species) | Henry Shevlin
+- 2026-12-08 | [Love (and Lunch) on the Spectrum (Taste)](https://tastecooking.com/love-and-lunch-on-the-spectrum/) | Abe Beame
+- 2026-12-04 | [What AI Surveillance Sees in the Borderlands (High Country News)](https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/) | Annie Rosenthal
+- 2026-11-24 | [The Bombmaker Next Door (Dispatch)](https://dispatch-media.com/the-bombmaker-next-door/) | Andrew Kersley

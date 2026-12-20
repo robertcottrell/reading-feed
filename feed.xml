@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Overlooked Reads</title>
+    <link>https://robertcottrell.github.io/reading-feed/</link>
+    <atom:link href="https://robertcottrell.github.io/reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Good recent articles from less-recommended publications.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 20 Dec 2026 08:34:00 GMT</lastBuildDate>
+    <item>
+      <title>The Performance of Having Ideas (Furqaan, Substack)</title>
+      <link>https://exurbius.substack.com/p/the-performance-of-having-ideas</link>
+      <guid isPermaLink="true">https://exurbius.substack.com/p/the-performance-of-having-ideas</guid>
+      <dc:creator>Furqaan</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A critique of people who wear Marxism as an online identity without the reading or the political work behind it.</description>
+    </item>
+    <item>
+      <title>The Hunt for Red Algae (bioGraphic)</title>
+      <link>https://biographic.com/the-hunt-for-red-algae/</link>
+      <guid isPermaLink="true">https://biographic.com/the-hunt-for-red-algae/</guid>
+      <dc:creator>Ben Seal</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Divers in a remote Hawaiian marine sanctuary find an unfamiliar seaweed smothering the coral, and scientists try to work out where it came from.</description>
+    </item>
+    <item>
+      <title>Everything Is Fiction (Investing 101)</title>
+      <link>https://investing101.substack.com/p/everything-is-fiction</link>
+      <guid isPermaLink="true">https://investing101.substack.com/p/everything-is-fiction</guid>
+      <dc:creator>Kyle Harrison</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <description>After almost five years of weekly essays, a writer looks at what months of using AI did to his voice and his thinking.</description>
+    </item>
+    <item>
+      <title>To Revive an Estuary (Earth Island Journal)</title>
+      <link>https://www.earthisland.org/journal/index.php/magazine/entry/reviving-an-indigenous-foodway-in-the-cowichan-estuary</link>
+      <guid isPermaLink="true">https://www.earthisland.org/journal/index.php/magazine/entry/reviving-an-indigenous-foodway-in-the-cowichan-estuary</guid>
+      <dc:creator>Serena Renner</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On Vancouver Island, a project to bring back Indigenous food-growing in the Cowichan estuary meets local opposition.</description>
+    </item>
+    <item>
+      <title>Two Encounters With ‘Ruth’ (Defector)</title>
+      <link>https://defector.com/two-encounters-with-ruth</link>
+      <guid isPermaLink="true">https://defector.com/two-encounters-with-ruth</guid>
+      <dc:creator>Rachel Vorona Cote</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A writer returns to Elizabeth Gaskell's 1853 novel Ruth, which she first read as a college student.</description>
+    </item>
+    <item>
+      <title>A Revolutionary Species (Polytropolis)</title>
+      <link>https://www.polytropolis.com/p/a-revolutionary-species</link>
+      <guid isPermaLink="true">https://www.polytropolis.com/p/a-revolutionary-species</guid>
+      <dc:creator>Henry Shevlin</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A philosopher places AI in a long line of inventions, writing included, that changed how people think.</description>
+    </item>
+    <item>
+      <title>Love (and Lunch) on the Spectrum (Taste)</title>
+      <link>https://tastecooking.com/love-and-lunch-on-the-spectrum/</link>
+      <guid isPermaLink="true">https://tastecooking.com/love-and-lunch-on-the-spectrum/</guid>
+      <dc:creator>Abe Beame</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A father who loves food writes about the daily struggle of meals with his autistic son.</description>
+    </item>
+    <item>
+      <title>What AI Surveillance Sees in the Borderlands (High Country News)</title>
+      <link>https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/</link>
+      <guid isPermaLink="true">https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/</guid>
+      <dc:creator>Annie Rosenthal</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A profile of an artist who photographs AI surveillance towers on the US-Mexico border, then requests the records of what they saw of him.</description>
+    </item>
+    <item>
+      <title>The Bombmaker Next Door (Dispatch)</title>
+      <link>https://dispatch-media.com/the-bombmaker-next-door/</link>
+      <guid isPermaLink="true">https://dispatch-media.com/the-bombmaker-next-door/</guid>
+      <dc:creator>Andrew Kersley</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+      <description>After a man in St Helens, England, died, police found more than 400 homemade devices in his house. His neighbours remember him fondly.</description>
+    </item>
+  </channel>
+</rss>
