@@ -6,7 +6,7 @@
 - Good enough to be recommended on The Browser, but not already recommended there.
 - Subjects: history and ideas; science and nature; books, arts and culture; reporting and true stories. Rotate between them.
 - As wide a range of sources as possible: small magazines, university and museum publications, regional and non-American outlets, independent blogs and newsletters.
-- Do not use a publication already used for any of the last 20 entries in PICKS.md. Do not rely on one aggregator.
+- Do not use a publication already used for any of the last 40 entries in PICKS.md. Do not rely on one aggregator.
 - Published roughly within the past month, in English.
 
 ## Checks before adding
@@ -18,6 +18,7 @@
 
 ## Adding
 
-- One or two a weekday. Add nothing if nothing is good enough.
+- Up to five a weekday, if enough are good enough. Five is a ceiling, not a target: add fewer, or none, rather than lower the standard.
+- No two from the same publication on one day, and spread the day's picks across subjects.
 - Write the description in original words, one sentence, with no quotation from the article.
 - Use add_picks.py. Never change the link of an article already in the feed.

@@ -14,7 +14,7 @@ from email.utils import format_datetime, parsedate_to_datetime
 BASE = 'https://robertcottrell.github.io/reading-feed/'
 TITLE = 'Overlooked Reads'
 ABOUT = 'Good recent articles from a wide range of publications.'
-KEEP = 30
+KEEP = 50
 DC, ATOM = 'http://purl.org/dc/elements/1.1/', 'http://www.w3.org/2005/Atom'
 h = html.escape
 key = lambda u: re.sub(r'^https?://(www\.)?', '', u).split('?')[0].split('#')[0].rstrip('/').lower()
