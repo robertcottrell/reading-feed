@@ -5,7 +5,7 @@ Usage: python3 add_picks.py new.json
 new.json is a list of objects with: title, publication, url, author,
 date (YYYY-MM-DD, when the article was published), description and
 words (approximate length as a whole number, or null if it cannot be judged).
-The length is added to the end of the description, so do not write it there.
+The description should be 50 to 60 words. The length is added to the end of the description, so do not write it there.
 Keep new.json outside this folder. Nothing is written if any entry is invalid.
 """
 import html, json, re, sys
@@ -38,6 +38,8 @@ for n, a in enumerate(json.load(open(sys.argv[1], encoding='utf-8'))):
     w = a.get('words')
     if 'words' not in a or (w is not None and (type(w) is not int or not 100 <= w <= 100000)):
         sys.exit(f'words must be a whole number or null: {a["title"]}')
+    if not 45 <= len(a['description'].split()) <= 65:
+        sys.exit(f'Description must be 50 to 60 words, not {len(a["description"].split())}: {a["title"]}')
     if not re.fullmatch(r'https?://[^\s()<>"]+', a['url']):
         sys.exit(f'Bad link: {a["url"]}')
     if date.fromisoformat(a['date']) > now.date() + timedelta(days=1):
