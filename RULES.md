@@ -7,6 +7,7 @@
 - Subjects: history and ideas; science and nature; books, arts and culture; reporting and true stories. Rotate between them.
 - As wide a range of sources as possible: small magazines, university and museum publications, regional and non-American outlets, independent blogs and newsletters.
 - Do not use a publication already used for any of the last 40 entries in PICKS.md. Do not rely on one aggregator.
+- Controversial, uncomfortable or provocative pieces are welcome, from any point of view, if they are well argued and well written. Do not skip a piece because its subject is sensitive or its argument may offend. Describe its argument fairly, as the author's own, without endorsing it or adding a warning. The limit is material that promotes hatred or violence against people.
 - Published roughly within the past month, in English.
 
 ## Checks before adding
