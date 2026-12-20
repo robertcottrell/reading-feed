@@ -3,7 +3,9 @@
 
 Usage: python3 add_picks.py new.json
 new.json is a list of objects with: title, publication, url, author,
-date (YYYY-MM-DD, when the article was published) and description.
+date (YYYY-MM-DD, when the article was published), description and
+words (approximate length as a whole number, or null if it cannot be judged).
+The length is added to the end of the description, so do not write it there.
 Keep new.json outside this folder. Nothing is written if any entry is invalid.
 """
 import html, json, re, sys
@@ -33,6 +35,9 @@ for n, a in enumerate(json.load(open(sys.argv[1], encoding='utf-8'))):
     for f in ('title', 'publication', 'url', 'author', 'date', 'description'):
         if not str(a.get(f, '')).strip():
             sys.exit(f'Missing {f}: {a}')
+    w = a.get('words')
+    if 'words' not in a or (w is not None and (type(w) is not int or not 100 <= w <= 100000)):
+        sys.exit(f'words must be a whole number or null: {a["title"]}')
     if not re.fullmatch(r'https?://[^\s()<>"]+', a['url']):
         sys.exit(f'Bad link: {a["url"]}')
     if date.fromisoformat(a['date']) > now.date() + timedelta(days=1):
@@ -40,9 +45,10 @@ for n, a in enumerate(json.load(open(sys.argv[1], encoding='utf-8'))):
     if key(a['url']) in seen:
         sys.exit(f'Already picked: {a["url"]}')
     seen.add(key(a['url']))
+    length = f' (about {max(100, round(w, -2)):,} words)' if w else ''
     title = f'{a["title"]} ({a["publication"]})'
     items.append(dict(title=title, url=a['url'], author=a['author'], date=a['date'],
-                      added=now - timedelta(minutes=n), description=a['description']))
+                      added=now - timedelta(minutes=n), description=a['description'].strip() + length))
     rows.append(f'- {a["date"]} | [{title}]({a["url"]}) | {a["author"]}\n')
 items = sorted(items, key=lambda x: x['added'], reverse=True)[:KEEP]
 

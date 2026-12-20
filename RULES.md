@@ -21,4 +21,5 @@
 - Up to five a weekday, if enough are good enough. Five is a ceiling, not a target: add fewer, or none, rather than lower the standard.
 - No two from the same publication on one day, and spread the day's picks across subjects.
 - Write the description in original words, one sentence, with no quotation from the article.
+- Give each article's approximate length in words. Use a published word count if there is one (Longreads lists them); otherwise estimate from the full text, or about 230 words per minute of stated reading time. If it cannot be judged, use null rather than guess.
 - Use add_picks.py. Never change the link of an article already in the feed.
