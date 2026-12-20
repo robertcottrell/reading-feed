@@ -5,7 +5,11 @@
 - Writing of lasting value: pieces that will be as interesting in ten years as today. Not news, opinion on the week's events, listicles or product coverage.
 - Good enough to be recommended on The Browser, but not already recommended there.
 - Subjects: history and ideas; science and nature; books, arts and culture; reporting and true stories. Rotate between them.
-- As wide a range of sources as possible: small magazines, university and museum publications, regional and non-American outlets, independent blogs and newsletters.
+- The more obscure or unusual the publication, the better. The aim is to introduce readers to interesting publications as well as interesting articles. Between two equally good pieces, always take the one from the less familiar source.
+- Look in places such as: small and regional magazines; journals of societies, museums, libraries, archives and universities; trade, craft and hobby publications; local history and natural history groups; non-American outlets and English-language magazines from anywhere in the world; independent blogs and newsletters with few readers.
+- Well-known titles (for example Quanta, The Believer, Aeon, the New Yorker, the Guardian) only for something exceptional, and at most one a day. Aggregators such as Longreads mostly point to familiar titles, so search beyond them.
+- Obscurity is not enough by itself: the writing must still be excellent, by a real named author or an established pseudonym, and not machine-written filler.
+- When the publication is unfamiliar, use a few words of the description to say what it is, if that can be confirmed.
 - Do not use a publication already used for any of the last 40 entries in PICKS.md. Do not rely on one aggregator.
 - Controversial, uncomfortable or provocative pieces are welcome, from any point of view, if they are well argued and well written. Do not skip a piece because its subject is sensitive or its argument may offend. Describe its argument fairly, as the author's own, without endorsing it or adding a warning. The limit is material that promotes hatred or violence against people.
 - Published roughly within the past month, in English.
