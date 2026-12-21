@@ -12,7 +12,7 @@
 - When the publication is unfamiliar, use a few words of the description to say what it is, if that can be confirmed.
 - Do not use a publication already used for any of the last 40 entries in PICKS.md. Do not rely on one aggregator.
 - Controversial, uncomfortable or provocative pieces are welcome, from any point of view, if they are well argued and well written. Do not skip a piece because its subject is sensitive or its argument may offend. Describe its argument fairly, as the author's own, without endorsing it or adding a warning. The limit is material that promotes hatred or violence against people.
-- Published roughly within the past month, in English.
+- Published roughly within the past month, in English, or in an Indian language or Chinese (see the section on other languages).
 
 ## The editor's scores (21 December 2026)
 
@@ -62,8 +62,10 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 
 ## Picks from other languages
 
-The owner has asked for occasional picks from non-English publications in India and China. Add these only when he asks for them; the daily run stays English-only unless this section says otherwise.
+The owner wants pieces from non-English publications in India (Bengali, Hindi, Tamil, Malayalam, Marathi and other Indian languages) and Chinese-language publications (mainland China, Taiwan, Hong Kong) as a regular part of the feed.
 
-- Put the country in brackets after the publication's name, for example "Robbar (India)" or "Southern People Weekly (China)". Use "(Taiwan)" for publications from Taiwan.
+- On each weekday run, spend part of the search on these, and include up to two a day if they reach the same threshold as English picks (likely to score 6 or more). They count towards the daily limit of five. Some days there will be none.
+- Read the original text, not a summary of it, before choosing. Use only facts confirmed in the article. Prefer pieces that are free to read and open in a web browser, not only inside an app.
+- Put the place in brackets after the publication's name: "(India)", "(China)", "(Taiwan)" or "(Hong Kong)", for example "Robbar (India)".
 - Give an English title, and start the description with the language, for example "In Bengali."
-- For Chinese, give the length in characters inside the description and set words to null.
+- For Chinese, give the length in characters inside the description and set words to null. For Indian languages, give an estimated word count as usual.
