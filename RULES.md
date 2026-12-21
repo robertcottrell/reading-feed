@@ -25,7 +25,7 @@ The owner of this feed used to edit The Browser. He scores each pick by how like
 - 2: not a Browser piece, but understandable on a thin day.
 - 0: not a Browser piece, and hard to see why it was suggested.
 
-Aim for 8 and above. A day of one or two 8s beats a day of five 6s.
+The threshold is 6: include any piece likely to score 6 or more, up to the daily limit of five. Rank the day's candidates and prefer likely 8s and 10s, but do not leave out a good 6 just because no 8 was found. Leave out anything likely to score 4 or below.
 
 His first scores:
 
@@ -40,7 +40,7 @@ He was pleased overall, and pleased to see publications that have not appeared o
 What the scores suggest (a reading of them, to be revised as more scores come in):
 
 - The best picks give the reader something they did not know and will want to repeat: a big, strange idea made clear (Boltzmann brains), a forgotten episode with a surprising turn (Rilke following a spirit to Toledo), a reported story with a twist (the bombmaker whose neighbours mourned him), or a bold argument about where people are heading (AI as the latest invention to remake the mind).
-- Competent pieces on expected subjects score 6: solid science reporting, regional environmental disputes, literary history, gentle profiles. Use them only when nothing more surprising is available.
+- Competent pieces on expected subjects score 6: solid science reporting, regional environmental disputes, literary history, gentle profiles. They are welcome, but come after stronger pieces when there are more than five candidates.
 - Book reviews that mainly retell a familiar life, and personal or family essays, score lower.
 - Avoid essays about online life, Substack culture, self-presentation, or a writer's own writing habits and tools. These scored lowest.
 - An unknown publication does not make up for an ordinary piece. Obscurity breaks ties; it does not raise the score.
