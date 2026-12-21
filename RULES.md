@@ -64,6 +64,6 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 
 The owner has asked for occasional picks from non-English publications in India and China. Add these only when he asks for them; the daily run stays English-only unless this section says otherwise.
 
-- Put the country in brackets after the publication's name, for example "Robbar (India)" or "Southern People Weekly (China)".
+- Put the country in brackets after the publication's name, for example "Robbar (India)" or "Southern People Weekly (China)". Use "(Taiwan)" for publications from Taiwan.
 - Give an English title, and start the description with the language, for example "In Bengali."
 - For Chinese, give the length in characters inside the description and set words to null.

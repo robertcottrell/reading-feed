@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-13 | [Jia Yan on the Cats of Ancient Egypt (Shanghai Review of Books (China))](https://www.thepaper.cn/newsDetail_forward_34655689) | Chang Yangming, interviewing Jia Yan
+- 2026-12-16 | [Polar Expedition: Hai Kung, Pioneer of Taiwan's Deep-Sea Fishing (StoryStudio (Taiwan))](https://storystudio.tw/article/gushi/hai-kung-taiwan-antarctic-fishing) | Tsai Sheng-chang
+- 2026-12-16 | [An 1833 First Edition of Last Essays of Elia (Shanghai Review of Books (China))](https://www.thepaper.cn/newsDetail_forward_34660509) | Ke Weidong
 - 2026-12-15 | [Tunnel and Defence (Robbar (India))](https://robbar.in/recent-affairs/asansol-coal-mine-blast-article-by-joy-goswami/pid/78782/) | Joy Goswami
 - 2026-12-18 | [Did Dance Schools Invent 'Rabindranritya'? (Robbar (India))](https://robbar.in/column/rabindra-nritya-the-evolution-of-tagores-dance-tradition/pid/79098/) | Saibal Basu
 - 2026-12-20 | [The Worlds of Vittalrao (Jeyamohan.in (India))](https://www.jeyamohan.in/241110/) | Jeyamohan
