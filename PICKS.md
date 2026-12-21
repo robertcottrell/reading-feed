@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-09 | [“Can You Feel the Angel?” Rilke in Spain and the Spirit World (The Public Domain Review)](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/) | Sandra Richter
+- 2026-12-14 | [Pasternak’s Nobel was political dynamite (Engelsberg Ideas)](https://engelsbergideas.com/essays/pasternaks-nobel-was-political-dynamite/) | Bengt Jangfeldt
+- 2026-11-27 | [The Strange History of Future Sea Level Rise (Undark)](https://undark.org/2026/11/27/sea-level-rise/) | Evan Howell
 - 2026-12-09 | [Forrest MacGregor’s Problem (The Believer)](https://www.thebeliever.net/forrest-macgregors-problem/) | Chelsea Edgar
 - 2026-12-01 | [A Life Supremely Lived (Dublin Review of Books)](https://drb.ie/article/a-life-supremely-lived/) | John Banville
 - 2026-12-07 | [What Can We Learn From the Absurdity of Boltzmann Brains? (Quanta Magazine)](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/) | Stephen Ornes
