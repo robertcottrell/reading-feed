@@ -2,6 +2,11 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-15 | [Tunnel and Defence (Robbar (India))](https://robbar.in/recent-affairs/asansol-coal-mine-blast-article-by-joy-goswami/pid/78782/) | Joy Goswami
+- 2026-12-18 | [Did Dance Schools Invent 'Rabindranritya'? (Robbar (India))](https://robbar.in/column/rabindra-nritya-the-evolution-of-tagores-dance-tradition/pid/79098/) | Saibal Basu
+- 2026-12-20 | [The Worlds of Vittalrao (Jeyamohan.in (India))](https://www.jeyamohan.in/241110/) | Jeyamohan
+- 2026-12-13 | [What Did Einstein Think Quantum Mechanics Was Missing? (Fanpu, via Sina (China))](http://k.sina.com.cn/article_5953466483_162dab073019020hqe.html) | Fang Zaiqing
+- 2026-12-14 | [They Agreed Never to Talk About Shen Congwen, Then Spent Their Lives Finishing His Work (Southern People Weekly (China))](https://www.nfpeople.com/article/14443) | Ouyang Shilei
 - 2026-12-09 | [“Can You Feel the Angel?” Rilke in Spain and the Spirit World (The Public Domain Review)](https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/) | Sandra Richter
 - 2026-12-14 | [Pasternak’s Nobel was political dynamite (Engelsberg Ideas)](https://engelsbergideas.com/essays/pasternaks-nobel-was-political-dynamite/) | Bengt Jangfeldt
 - 2026-11-27 | [The Strange History of Future Sea Level Rise (Undark)](https://undark.org/2026/11/27/sea-level-rise/) | Evan Howell

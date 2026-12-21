@@ -59,3 +59,11 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 - Write a description of 50 to 60 words in original words, with no quotation from the article. Say what the piece is about, include a telling detail or two, and say what makes it worth reading. Use only facts confirmed in the article. Plain style, no hype, and do not give away the ending.
 - Give each article's approximate length in words. Use a published word count if there is one (Longreads lists them); otherwise estimate from the full text, or about 230 words per minute of stated reading time. If it cannot be judged, use null rather than guess.
 - Use add_picks.py. Never change the link of an article already in the feed.
+
+## Picks from other languages
+
+The owner has asked for occasional picks from non-English publications in India and China. Add these only when he asks for them; the daily run stays English-only unless this section says otherwise.
+
+- Put the country in brackets after the publication's name, for example "Robbar (India)" or "Southern People Weekly (China)".
+- Give an English title, and start the description with the language, for example "In Bengali."
+- For Chinese, give the length in characters inside the description and set words to null.
