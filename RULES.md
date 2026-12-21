@@ -14,6 +14,37 @@
 - Controversial, uncomfortable or provocative pieces are welcome, from any point of view, if they are well argued and well written. Do not skip a piece because its subject is sensitive or its argument may offend. Describe its argument fairly, as the author's own, without endorsing it or adding a warning. The limit is material that promotes hatred or violence against people.
 - Published roughly within the past month, in English.
 
+## The editor's scores (21 December 2026)
+
+The owner of this feed used to edit The Browser. He scores each pick by how likely he would have been to recommend it there:
+
+- 10: exceptionally good; would recommend it and feel pleased to do so.
+- 8: a good Browser piece; would recommend it unless the competition was astonishingly good.
+- 6: weak but adequate; might recommend it, depending on what else was available.
+- 4: could possibly be used, but not really a Browser piece.
+- 2: not a Browser piece, but understandable on a thin day.
+- 0: not a Browser piece, and hard to see why it was suggested.
+
+Aim for 8 and above. A day of one or two 8s beats a day of five 6s.
+
+His first scores:
+
+- 10: What Can We Learn From the Absurdity of Boltzmann Brains? (Quanta)
+- 8: "Can You Feel the Angel?" Rilke in Spain (Public Domain Review); A Revolutionary Species (Polytropolis); The Bombmaker Next Door (Dispatch)
+- 6: Pasternak's Nobel (Engelsberg Ideas); Forrest MacGregor's Problem (The Believer); Future Sea Level Rise (Undark); The Hunt for Red Algae (bioGraphic); To Revive an Estuary (Earth Island Journal); Two Encounters With 'Ruth' (Defector); What AI Surveillance Sees (High Country News)
+- 4: A Life Supremely Lived (Dublin Review of Books); Love (and Lunch) on the Spectrum (Taste)
+- 2: The Performance of Having Ideas (Furqaan); Everything Is Fiction (Investing 101)
+
+He was pleased overall, and pleased to see publications that have not appeared on The Browser before. Keep looking widely.
+
+What the scores suggest (a reading of them, to be revised as more scores come in):
+
+- The best picks give the reader something they did not know and will want to repeat: a big, strange idea made clear (Boltzmann brains), a forgotten episode with a surprising turn (Rilke following a spirit to Toledo), a reported story with a twist (the bombmaker whose neighbours mourned him), or a bold argument about where people are heading (AI as the latest invention to remake the mind).
+- Competent pieces on expected subjects score 6: solid science reporting, regional environmental disputes, literary history, gentle profiles. Use them only when nothing more surprising is available.
+- Book reviews that mainly retell a familiar life, and personal or family essays, score lower.
+- Avoid essays about online life, Substack culture, self-presentation, or a writer's own writing habits and tools. These scored lowest.
+- An unknown publication does not make up for an ordinary piece. Obscurity breaks ties; it does not raise the score.
+
 ## Checks before adding
 
 - Search thebrowser.com for the article's title and for its author. If that article has been recommended, skip it. Other articles from the same publication or author are fine, but prefer publications that rarely or never appear.
