@@ -2,6 +2,8 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-17 | [The End Of Empathy (Noema)](https://www.noemamag.com/the-end-of-empathy/) | Jacob Baynham
+- 2026-12-18 | [Snoopgate (Inside Story)](https://insidestory.org.au/snoopgate) | Matthew Ricketson
 - 2026-12-13 | [Jia Yan on the Cats of Ancient Egypt (Shanghai Review of Books (China))](https://www.thepaper.cn/newsDetail_forward_34655689) | Chang Yangming, interviewing Jia Yan
 - 2026-12-16 | [Polar Expedition: Hai Kung, Pioneer of Taiwan's Deep-Sea Fishing (StoryStudio (Taiwan))](https://storystudio.tw/article/gushi/hai-kung-taiwan-antarctic-fishing) | Tsai Sheng-chang
 - 2026-12-16 | [An 1833 First Edition of Last Essays of Elia (Shanghai Review of Books (China))](https://www.thepaper.cn/newsDetail_forward_34660509) | Ke Weidong
