@@ -2,6 +2,7 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-02 | [Why American Schools Always Look Like Something Else (JSTOR Daily)](https://daily.jstor.org/why-american-schools-always-look-like-something-else/) | Alex Houston
 - 2026-12-17 | [The End Of Empathy (Noema)](https://www.noemamag.com/the-end-of-empathy/) | Jacob Baynham
 - 2026-12-18 | [Snoopgate (Inside Story)](https://insidestory.org.au/snoopgate) | Matthew Ricketson
 - 2026-12-13 | [Jia Yan on the Cats of Ancient Egypt (Shanghai Review of Books (China))](https://www.thepaper.cn/newsDetail_forward_34655689) | Chang Yangming, interviewing Jia Yan
