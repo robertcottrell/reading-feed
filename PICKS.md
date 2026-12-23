@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-11-01 | [Kingdom of Fortresses (Archaeology)](https://archaeology.org/issues/november-december-2026/features/kingdom-of-fortresses/) | Tolga İldun
+- 2026-12-09 | [After AI Takes Over Knowledge Production, What Is Left for Theoretical Physicists? (The Intellectual, via Sina (China))](https://cj.sina.com.cn/articles/view/5705191799/1540e517701902f8dz) | Yu Xingyang
+- 2026-12-01 | [The Race to Write a History of Naples (History Today)](https://www.historytoday.com/archive/history-matters/race-write-history-naples) | Laura Incollingo
 - 2026-12-02 | [Why American Schools Always Look Like Something Else (JSTOR Daily)](https://daily.jstor.org/why-american-schools-always-look-like-something-else/) | Alex Houston
 - 2026-12-17 | [The End Of Empathy (Noema)](https://www.noemamag.com/the-end-of-empathy/) | Jacob Baynham
 - 2026-12-18 | [Snoopgate (Inside Story)](https://insidestory.org.au/snoopgate) | Matthew Ricketson

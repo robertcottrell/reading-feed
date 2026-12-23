@@ -6,7 +6,34 @@
     <atom:link href="https://robertcottrell.github.io/reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Good recent articles from a wide range of publications.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:52:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:17:16 GMT</lastBuildDate>
+    <item>
+      <title>Kingdom of Fortresses (Archaeology)</title>
+      <link>https://archaeology.org/issues/november-december-2026/features/kingdom-of-fortresses/</link>
+      <guid isPermaLink="true">https://archaeology.org/issues/november-december-2026/features/kingdom-of-fortresses/</guid>
+      <dc:creator>Tolga İldun</dc:creator>
+      <dc:date>2026-11-01</dc:date>
+      <pubDate>Wed, 23 Dec 2026 18:17:16 GMT</pubDate>
+      <description>A photojournalist's tour of Urartu, the Iron Age kingdom around Lake Van in eastern Turkey that grew from local chiefdoms into a rival of Assyria. Its kings built hilltop citadels, a canal some thirty miles long and temple inscriptions running to 88 lines. Archaeologists argue it was an innovator rather than a copier, and explain how it fell. (about 5,000 words)</description>
+    </item>
+    <item>
+      <title>After AI Takes Over Knowledge Production, What Is Left for Theoretical Physicists? (The Intellectual, via Sina (China))</title>
+      <link>https://cj.sina.com.cn/articles/view/5705191799/1540e517701902f8dz</link>
+      <guid isPermaLink="true">https://cj.sina.com.cn/articles/view/5705191799/1540e517701902f8dz</guid>
+      <dc:creator>Yu Xingyang</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+      <pubDate>Wed, 23 Dec 2026 18:16:16 GMT</pubDate>
+      <description>In Chinese. A theoretical physicist now working at an AI company asks what is left for scientists once machines produce results faster than people can grasp them. He rejects the comparison with Go, which survived AI as a pastime, and adapts Nozick's experience machine to weigh a life spent solving problems against one spent merely learning answers. About 8,500 characters.</description>
+    </item>
+    <item>
+      <title>The Race to Write a History of Naples (History Today)</title>
+      <link>https://www.historytoday.com/archive/history-matters/race-write-history-naples</link>
+      <guid isPermaLink="true">https://www.historytoday.com/archive/history-matters/race-write-history-naples</guid>
+      <dc:creator>Laura Incollingo</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+      <pubDate>Wed, 23 Dec 2026 18:15:16 GMT</pubDate>
+      <description>How two printers in late-seventeenth-century Naples, Domenico Antonio Parrino and Antonio Bulifon, fought over the city's official newspaper, its guidebooks and the right to publish its history under Spanish rule. Court privileges, changing royal masters and the War of the Spanish Succession turned their fortunes back and forth. A sharp short study of how politics shaped early publishing. (about 1,200 words)</description>
+    </item>
     <item>
       <title>Why American Schools Always Look Like Something Else (JSTOR Daily)</title>
       <link>https://daily.jstor.org/why-american-schools-always-look-like-something-else/</link>
