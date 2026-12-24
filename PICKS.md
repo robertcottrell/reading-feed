@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-05 | [We're Back, Barbarian! Mussolini's Latin Warning (Antigone)](https://antigonejournal.com/2026/12/mussolini-latin-bolzano/) | Mike Fontaine
+- 2026-12-02 | [The Case Against Autopilot (Places Journal)](https://placesjournal.org/article/the-case-against-autopilot/) | Edward Niedermeyer
+- 2026-12-14 | [Tree-Felling Disputes Mount: Between Public Safety and Saving Old Trees (The Reporter (Taiwan))](https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down) | Sun Wen-lin
 - 2026-11-01 | [Kingdom of Fortresses (Archaeology)](https://archaeology.org/issues/november-december-2026/features/kingdom-of-fortresses/) | Tolga İldun
 - 2026-12-09 | [After AI Takes Over Knowledge Production, What Is Left for Theoretical Physicists? (The Intellectual, via Sina (China))](https://cj.sina.com.cn/articles/view/5705191799/1540e517701902f8dz) | Yu Xingyang
 - 2026-12-01 | [The Race to Write a History of Naples (History Today)](https://www.historytoday.com/archive/history-matters/race-write-history-naples) | Laura Incollingo
