@@ -37,6 +37,12 @@ His first scores:
 
 He was pleased overall, and pleased to see publications that have not appeared on The Browser before. Keep looking widely.
 
+Further scores (24 December 2026):
+
+- 8: We're Back, Barbarian! Mussolini's Latin Warning (Antigone): Latin and humour, both positives; Why American Schools Always Look Like Something Else (JSTOR Daily): looks at something familiar in a new way, apparently esoteric but of wide potential interest
+- 6: After AI Takes Over Knowledge Production, What Is Left for Theoretical Physicists? (The Intellectual, China): anything thoughtful and insider-ish about AI development and its reception in China is likely to interest; The Race to Write a History of Naples (History Today): reasonable, but little colour and nothing to make the reader say "wow"
+- 4: Tree-Felling Disputes Mount (The Reporter, Taiwan): weak piece, though he liked that it came from a Chinese-language source; The Case Against Autopilot (Places Journal): interesting subject, very narrow treatment
+
 What the scores suggest (a reading of them, to be revised as more scores come in):
 
 - The best picks give the reader something they did not know and will want to repeat: a big, strange idea made clear (Boltzmann brains), a forgotten episode with a surprising turn (Rilke following a spirit to Toledo), a reported story with a twist (the bombmaker whose neighbours mourned him), or a bold argument about where people are heading (AI as the latest invention to remake the mind).
@@ -44,6 +50,9 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 - Book reviews that mainly retell a familiar life, and personal or family essays, score lower.
 - Avoid essays about online life, Substack culture, self-presentation, or a writer's own writing habits and tools. These scored lowest.
 - An unknown publication does not make up for an ordinary piece. Obscurity breaks ties; it does not raise the score.
+- An esoteric subject is fine if the payoff is wide: the best pieces make something familiar look new (school buildings as copies of churches, factories and offices). A promising subject treated narrowly scores 4.
+- Wit, humour and colour raise a score; learning is welcome when it is worn lightly (Latin with jokes). Solid, well-researched history with no colour or surprise stays at 6.
+- Chinese-language and Indian-language picks are welcome and the source counts in their favour, but they face the same bar: local policy disputes and civic reporting score 4. Actively look for thoughtful, insider-ish Chinese writing on AI development and how AI is received in China.
 
 ## Checks before adding
 
