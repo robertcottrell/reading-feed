@@ -12,7 +12,7 @@
 - When the publication is unfamiliar, use a few words of the description to say what it is, if that can be confirmed.
 - Do not use a publication already used for any of the last 40 entries in PICKS.md. Do not rely on one aggregator.
 - Controversial, uncomfortable or provocative pieces are welcome, from any point of view, if they are well argued and well written. Do not skip a piece because its subject is sensitive or its argument may offend. Describe its argument fairly, as the author's own, without endorsing it or adding a warning. The limit is material that promotes hatred or violence against people.
-- Published roughly within the past month, in English, or in an Indian language or Chinese (see the section on other languages).
+- Published roughly within the past month, in English, or in an Indian language, Chinese, Spanish or French (see the section on other languages).
 
 ## The editor's scores (21 December 2026)
 
@@ -52,7 +52,7 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 - An unknown publication does not make up for an ordinary piece. Obscurity breaks ties; it does not raise the score.
 - An esoteric subject is fine if the payoff is wide: the best pieces make something familiar look new (school buildings as copies of churches, factories and offices). A promising subject treated narrowly scores 4.
 - Wit, humour and colour raise a score; learning is welcome when it is worn lightly (Latin with jokes). Solid, well-researched history with no colour or surprise stays at 6.
-- Chinese-language and Indian-language picks are welcome and the source counts in their favour, but they face the same bar: local policy disputes and civic reporting score 4. Actively look for thoughtful, insider-ish Chinese writing on AI development and how AI is received in China.
+- Picks in other languages (Chinese, Indian languages, Spanish, French) are welcome and the source counts in their favour, but they face the same bar: local policy disputes and civic reporting score 4. Actively look for thoughtful, insider-ish Chinese writing on AI development and how AI is received in China.
 
 ## Checks before adding
 
@@ -71,10 +71,10 @@ What the scores suggest (a reading of them, to be revised as more scores come in
 
 ## Picks from other languages
 
-The owner wants pieces from non-English publications in India (Bengali, Hindi, Tamil, Malayalam, Marathi and other Indian languages) and Chinese-language publications (mainland China, Taiwan, Hong Kong) as a regular part of the feed.
+The owner wants pieces from non-English publications in India (Bengali, Hindi, Tamil, Malayalam, Marathi and other Indian languages) Chinese-language publications (mainland China, Taiwan, Hong Kong), Spanish-language publications (Spain and Latin America) and French-language publications (France, Belgium, Switzerland, Quebec, francophone Africa and elsewhere) as a regular part of the feed. Spanish and French were added on 24 December 2026.
 
-- On each weekday run, spend part of the search on these, and include up to two a day if they reach the same threshold as English picks (likely to score 6 or more). They count towards the daily limit of five. Some days there will be none.
+- On each weekday run, spend part of the search on these, rotating between the languages from day to day, and include up to two a day in total if they reach the same threshold as English picks (likely to score 6 or more). They count towards the daily limit of five. Some days there will be none.
 - Read the original text, not a summary of it, before choosing. Use only facts confirmed in the article. Prefer pieces that are free to read and open in a web browser, not only inside an app.
-- Put the place in brackets after the publication's name: "(India)", "(China)", "(Taiwan)" or "(Hong Kong)", for example "Robbar (India)".
-- Give an English title, and start the description with the language, for example "In Bengali."
-- For Chinese, give the length in characters inside the description and set words to null. For Indian languages, give an estimated word count as usual.
+- Put the place in brackets after the publication's name: "(India)", "(China)", "(Taiwan)", "(Hong Kong)", "(Spain)", "(Mexico)", "(Argentina)", "(France)" and so on, for example "Robbar (India)".
+- Give an English title, and start the description with the language, for example "In Bengali." or "In Spanish."
+- For Chinese, give the length in characters inside the description and set words to null. For Indian languages, Spanish and French, give an estimated word count as usual.
