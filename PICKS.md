@@ -2,6 +2,10 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-23 | [The Strange, Possibly True Tale Behind One of the Most Famous Photographs in History (Texas Monthly)](https://www.texasmonthly.com/culture/earthrise-nasa-photo-christmas-eve/) | Michael Agresta
+- 2026-12-21 | [The Hominin in the Mirror (Aeon)](https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us) | Peter Sahlins
+- 2026-12-23 | [I'm an AI Researcher. I Had AI Psychosis (The Walrus)](https://thewalrus.ca/ai-psychosis/) | Philippe Beaudoin
+- 2026-12-21 | [Living History (The American Scholar)](https://theamericanscholar.org/living-history/) | Bronwen Everill
 - 2026-12-05 | [We're Back, Barbarian! Mussolini's Latin Warning (Antigone)](https://antigonejournal.com/2026/12/mussolini-latin-bolzano/) | Mike Fontaine
 - 2026-12-02 | [The Case Against Autopilot (Places Journal)](https://placesjournal.org/article/the-case-against-autopilot/) | Edward Niedermeyer
 - 2026-12-14 | [Tree-Felling Disputes Mount: Between Public Safety and Saving Old Trees (The Reporter (Taiwan))](https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down) | Sun Wen-lin
