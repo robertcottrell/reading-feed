@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-15 | [Secrets, Lies and Skimming Stones (ESPN)](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal) | Kent Babb
+- 2026-12-09 | [Inside China's AI Labs: 200 People Hold the Real Power, While Top Graduates Wait Outside (Phoenix Tech (China))](https://tech.ifeng.com/c/8yiWMbjU6fj) | Zhao Zikun
+- 2026-12-01 | [The Faith of the Arsonists (Letras Libres (Spain))](https://letraslibres.com/revista/la-fe-de-los-incendiarios/22/12/2026/) | Ernesto Castro
 - 2026-12-23 | [The Strange, Possibly True Tale Behind One of the Most Famous Photographs in History (Texas Monthly)](https://www.texasmonthly.com/culture/earthrise-nasa-photo-christmas-eve/) | Michael Agresta
 - 2026-12-21 | [The Hominin in the Mirror (Aeon)](https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us) | Peter Sahlins
 - 2026-12-23 | [I'm an AI Researcher. I Had AI Psychosis (The Walrus)](https://thewalrus.ca/ai-psychosis/) | Philippe Beaudoin
