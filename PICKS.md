@@ -2,6 +2,10 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-09 | [Putin's Pro-war Poets (The New York Review of Books)](https://www.nybooks.com/online/2026/12/09/putins-pro-war-poets-z-poetry-russia/) | Madeleine Wulfahrt
+- 2026-12-15 | [Seeing the Lord God Bird (Oxford American)](https://oxfordamerican.org/oa-now/seeing-the-lord-god-bird) | Sarah Melotte
+- 2026-11-20 | [Unbuilding the Chicken of Tomorrow (VQR)](https://www.vqronline.org/fall-2026/reporting/unbuilding-chicken-tomorrow) | Maryn McKenna
+- 2026-12-16 | [The Other Histories of Sexuality (Books & Ideas)](https://laviedesidees.fr/The-Other-Histories-of-Sexuality) | Stuart Elden
 - 2026-12-15 | [Secrets, Lies and Skimming Stones (ESPN)](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal) | Kent Babb
 - 2026-12-09 | [Inside China's AI Labs: 200 People Hold the Real Power, While Top Graduates Wait Outside (Phoenix Tech (China))](https://tech.ifeng.com/c/8yiWMbjU6fj) | Zhao Zikun
 - 2026-12-01 | [The Faith of the Arsonists (Letras Libres (Spain))](https://letraslibres.com/revista/la-fe-de-los-incendiarios/22/12/2026/) | Ernesto Castro
