@@ -2,6 +2,10 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-11-16 | [Brazil's Beautiful Blue Bird Was the Star of the Animated Hit 'Rio.' In Real Life, Bringing the Species Back From the Brink Put It in the Middle of a Huge Drama (Smithsonian)](https://www.smithsonianmag.com/science-nature/brazil-beautiful-blue-bird-star-animated-hit-rio-real-life-bringing-species-back-from-brink-180989841/) | Joshua Hammer
+- 2026-12-15 | [Cycles of Taste (Works in Progress)](https://worksinprogress.co/issue/cycles-of-taste/) | Samuel Hughes
+- 2026-12-01 | [68 Ways to Define Life (Big Think)](https://bigthink.com/science-tech/68-ways-to-define-life/) | Philip Ball
+- 2026-12-23 | [Knowledge Made "Cheap" by Large Models (Tencent Tech, via 36Kr (China))](https://eu.36kr.com/zh/p/4124390602690563) | Hu Yong
 - 2026-12-09 | [Putin's Pro-war Poets (The New York Review of Books)](https://www.nybooks.com/online/2026/12/09/putins-pro-war-poets-z-poetry-russia/) | Madeleine Wulfahrt
 - 2026-12-15 | [Seeing the Lord God Bird (Oxford American)](https://oxfordamerican.org/oa-now/seeing-the-lord-god-bird) | Sarah Melotte
 - 2026-11-20 | [Unbuilding the Chicken of Tomorrow (VQR)](https://www.vqronline.org/fall-2026/reporting/unbuilding-chicken-tomorrow) | Maryn McKenna
