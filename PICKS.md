@@ -2,6 +2,9 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-17 | [Is China's AI Optimism More Fragile than It Appears? (Sinification)](https://www.sinification.org/p/is-chinas-ai-optimism-more-fragile) | Sun Liping, introduced by Christian Shepherd
+- 2026-12-14 | [This Ancient Technology of Memory (Poetry Foundation)](https://www.poetryfoundation.org/articles/1846186/this-ancient-technology-of-memory) | Joshua Bennett
+- 2026-12-10 | [Only a God Can Save Us (The Lamp)](https://thelampmagazine.com/issues/issue-38/only-a-god-can-save-us) | Jude Russo
 - 2026-11-16 | [Brazil's Beautiful Blue Bird Was the Star of the Animated Hit 'Rio.' In Real Life, Bringing the Species Back From the Brink Put It in the Middle of a Huge Drama (Smithsonian)](https://www.smithsonianmag.com/science-nature/brazil-beautiful-blue-bird-star-animated-hit-rio-real-life-bringing-species-back-from-brink-180989841/) | Joshua Hammer
 - 2026-12-15 | [Cycles of Taste (Works in Progress)](https://worksinprogress.co/issue/cycles-of-taste/) | Samuel Hughes
 - 2026-12-01 | [68 Ways to Define Life (Big Think)](https://bigthink.com/science-tech/68-ways-to-define-life/) | Philip Ball
