@@ -2,6 +2,10 @@
 
 Every article that has been in the feed. Check here before adding one.
 
+- 2026-12-03 | [Is the Great Divergence Going Into Reverse? (Le Grand Continent (France))](https://legrandcontinent.eu/fr/dimanches/la-grande-divergence-est-elle-en-train-de-sinverser/) | Guillaume Erner, interviewing Kenneth Pomeranz
+- 2026-12-21 | [A Radical Twist on Gaia, Fifty Years Later (Nautilus)](https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779) | Elena Kazamia
+- 2026-12-28 | [A DeepSeek Engineer's Year-End Review (LessWrong)](https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a) | intlsy (translated; posted by Dalmert)
+- 2026-12-15 | [Can These Bones Live? (Plough)](https://www.plough.com/articles/can-these-bones-live) | Samuel Cheung
 - 2026-12-17 | [Is China's AI Optimism More Fragile than It Appears? (Sinification)](https://www.sinification.org/p/is-chinas-ai-optimism-more-fragile) | Sun Liping, introduced by Christian Shepherd
 - 2026-12-14 | [This Ancient Technology of Memory (Poetry Foundation)](https://www.poetryfoundation.org/articles/1846186/this-ancient-technology-of-memory) | Joshua Bennett
 - 2026-12-10 | [Only a God Can Save Us (The Lamp)](https://thelampmagazine.com/issues/issue-38/only-a-god-can-save-us) | Jude Russo

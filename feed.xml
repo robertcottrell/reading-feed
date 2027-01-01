@@ -6,7 +6,43 @@
     <atom:link href="https://robertcottrell.github.io/reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Good recent articles from a wide range of publications.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:01:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:58:19 GMT</lastBuildDate>
+    <item>
+      <title>Is the Great Divergence Going Into Reverse? (Le Grand Continent (France))</title>
+      <link>https://legrandcontinent.eu/fr/dimanches/la-grande-divergence-est-elle-en-train-de-sinverser/</link>
+      <guid isPermaLink="true">https://legrandcontinent.eu/fr/dimanches/la-grande-divergence-est-elle-en-train-de-sinverser/</guid>
+      <dc:creator>Guillaume Erner, interviewing Kenneth Pomeranz</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+      <pubDate>Fri, 01 Jan 2027 05:58:19 GMT</pubDate>
+      <description>In French. The historian whose work reframed the question of why Britain, not China, industrialised first discusses his argument and its critics. He explains why he doubts that property rights or institutions decided the matter, compares the light tax burden of the Qing state with Britain's, and weighs China's prospects today. A rich conversation. (about 7,000 words)</description>
+    </item>
+    <item>
+      <title>A Radical Twist on Gaia, Fifty Years Later (Nautilus)</title>
+      <link>https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779</link>
+      <guid isPermaLink="true">https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779</guid>
+      <dc:creator>Elena Kazamia</dc:creator>
+      <dc:date>2026-12-21</dc:date>
+      <pubDate>Fri, 01 Jan 2027 05:57:19 GMT</pubDate>
+      <description>An interview with W. Ford Doolittle, the evolutionary biologist who spent decades as a sharp critic of James Lovelock's Gaia hypothesis, and who has changed his mind in his eighties. He explains how natural selection might act on lasting processes such as the nitrogen cycle rather than on reproducing organisms, and what that means for humanity. (about 2,300 words)</description>
+    </item>
+    <item>
+      <title>A DeepSeek Engineer's Year-End Review (LessWrong)</title>
+      <link>https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a</guid>
+      <dc:creator>intlsy (translated; posted by Dalmert)</dc:creator>
+      <dc:date>2026-12-28</dc:date>
+      <pubDate>Fri, 01 Jan 2027 05:56:19 GMT</pubDate>
+      <description>A translated year-end essay by an engineer at DeepSeek who writes the low-level code that makes its models run fast, including on Huawei chips. He describes watching AI take over first the routine parts of his job and then the core design work, and explains why he rejects simply waiting for better models. Rare testimony from inside a Chinese lab. (about 2,800 words)</description>
+    </item>
+    <item>
+      <title>Can These Bones Live? (Plough)</title>
+      <link>https://www.plough.com/articles/can-these-bones-live</link>
+      <guid isPermaLink="true">https://www.plough.com/articles/can-these-bones-live</guid>
+      <dc:creator>Samuel Cheung</dc:creator>
+      <dc:date>2026-12-15</dc:date>
+      <pubDate>Fri, 01 Jan 2027 05:55:19 GMT</pubDate>
+      <description>A theology teacher joins Jesuits and volunteer searchers walking a desert valley near Ajo, Arizona, looking for the remains of migrants who died crossing from Mexico. He finds a rib and a mobile phone. The piece connects a border policy that pushed crossings into lethal terrain with the prophet Ezekiel's valley of dry bones, and asks what such work achieves. (about 4,500 words)</description>
+    </item>
     <item>
       <title>Is China's AI Optimism More Fragile than It Appears? (Sinification)</title>
       <link>https://www.sinification.org/p/is-chinas-ai-optimism-more-fragile</link>
@@ -420,42 +456,6 @@
       <dc:date>2026-12-10</dc:date>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <description>Rachel Vorona Cote first read Elizabeth Gaskell's Ruth at nineteen and loved its sympathy for a young woman seduced, abandoned and shamed. Returning to it at forty-one, now a mother, she loses patience with the heroine's saintly penitence and grows more interested in the narrator's doubts. A frank personal essay about how a novel changes when its reader does. (about 4,000 words)</description>
-    </item>
-    <item>
-      <title>A Revolutionary Species (Polytropolis)</title>
-      <link>https://www.polytropolis.com/p/a-revolutionary-species</link>
-      <guid isPermaLink="true">https://www.polytropolis.com/p/a-revolutionary-species</guid>
-      <dc:creator>Henry Shevlin</dc:creator>
-      <dc:date>2026-12-10</dc:date>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Henry Shevlin, a philosopher, sees AI as the latest of several inventions to remake the human mind, after writing, mass media and smartphones. Each brought new powers and let old skills fade. He weighs the early evidence, from pupils helped by AI tutors in Nigeria to others in Turkey who leaned on it too heavily, and argues that design matters. (about 1,300 words)</description>
-    </item>
-    <item>
-      <title>Love (and Lunch) on the Spectrum (Taste)</title>
-      <link>https://tastecooking.com/love-and-lunch-on-the-spectrum/</link>
-      <guid isPermaLink="true">https://tastecooking.com/love-and-lunch-on-the-spectrum/</guid>
-      <dc:creator>Abe Beame</dc:creator>
-      <dc:date>2026-12-08</dc:date>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Abe Beame loves food; his autistic son finds much of it unbearable, especially mixed textures. After a year of cooking more than a hundred dishes to widen the boy's diet, Beame talks to a scientist, a therapist and several chefs, one of them autistic. He learns why control and familiarity matter, and comes to care less about a clean plate. (about 3,800 words)</description>
-    </item>
-    <item>
-      <title>What AI Surveillance Sees in the Borderlands (High Country News)</title>
-      <link>https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/</link>
-      <guid isPermaLink="true">https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/</guid>
-      <dc:creator>Annie Rosenthal</dc:creator>
-      <dc:date>2026-12-04</dc:date>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Dylan Anthony Gonzales photographs the AI surveillance towers along the US-Mexico border, then asks the government for the footage the towers took of him. Officials confirmed the files existed but refused to release them, so he made art from the refusals. Annie Rosenthal's profile asks what values are built into machines that decide who looks like a threat. (about 4,000 words)</description>
-    </item>
-    <item>
-      <title>The Bombmaker Next Door (Dispatch)</title>
-      <link>https://dispatch-media.com/the-bombmaker-next-door/</link>
-      <guid isPermaLink="true">https://dispatch-media.com/the-bombmaker-next-door/</guid>
-      <dc:creator>Andrew Kersley</dc:creator>
-      <dc:date>2026-11-24</dc:date>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <description>When John Nelson died in St Helens, England, in 2025, paramedics noticed two grenades on his mantelpiece. Police found more than 400 devices and a house full of booby traps, and cleared 200 households. They described a recluse. Neighbours, who had long known about his hobby, remembered a kind eccentric, and more than a hundred attended his funeral. (about 3,400 words)</description>
     </item>
   </channel>
 </rss>
